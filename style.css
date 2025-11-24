@@ -211,7 +211,7 @@ main {
 }
 
 
-/* This is the styling of the images in each toturial */
+/* This will be my styling of the images in each toturial part/section*/
 .tutorial img {
   
   
@@ -228,7 +228,7 @@ main {
 .diagram-card {
   position: relative;
   /* max-width: 800px; */
-  /* padding-right: 15%;        optional: prevents it from getting too big */
+  /* /* padding-right: 15%;        */
   
 }
 
@@ -242,7 +242,7 @@ main {
 /* the hotspots are for recognizing where is clickable for the diagram part!!!!!!! */
 .hotspot {
   position: absolute;
-  background: red;
+  background: transparent;
   border: 20px;
   cursor: pointer;
   
